@@ -78,7 +78,7 @@ secondary = { name = "25", heading = "244" }
 type = "airport"
 name = "BOST"
 icao = "OABT"
-display = true
+display = false
 elevation_feet = "2546"
 
 [airport.coordinates.dms]
@@ -91,10 +91,6 @@ zone_band = "R"
 grid = "PQ"
 easting = "29530"
 northing = "92454"
-
-[airport.navaids]
-adf = "370.00"
-fm = "42.90"
 
 [airport.frequencies]
 hf = "4.050"
@@ -114,7 +110,7 @@ secondary = { name = "19", heading = "184" }
 type = "airport"
 name = "CAMP BASTION"
 icao = "OAZI"
-display = true
+display = false
 elevation_feet = "2886"
 
 [airport.coordinates.dms]
@@ -131,8 +127,6 @@ northing = "24479"
 [airport.navaids]
 tacan = "98X"
 ndb = "423.00"
-adf = "220.00"
-fm = "53.10"
 
 [airport.frequencies]
 hf = "3.900"
@@ -151,7 +145,7 @@ secondary = { name = "19", heading = "187" }
 [[airport]]
 type = "airport"
 name = "CAMP BASTION HELIPORT"
-display = true
+display = false
 elevation_feet = "2901"
 
 [airport.coordinates.dms]
@@ -183,7 +177,7 @@ secondary = { name = "19", heading = "187" }
 type = "airport"
 name = "CHAGHCHARAN"
 icao = "OACC"
-display = true
+display = false
 elevation_feet = "7450"
 
 [airport.coordinates.dms]
@@ -196,10 +190,6 @@ zone_band = "S"
 grid = "QU"
 easting = "08469"
 northing = "22881"
-
-[airport.navaids]
-adf = "820.00"
-fm = "55.30"
 
 [airport.frequencies]
 hf = "3.825"
@@ -219,7 +209,7 @@ secondary = { name = "25", heading = "242" }
 type = "airport"
 name = "DWYER"
 icao = "OADY"
-display = true
+display = false
 elevation_feet = "2398"
 
 [airport.coordinates.dms]
@@ -235,8 +225,6 @@ northing = "40281"
 
 [airport.navaids]
 tacan = "46X"
-adf = "210.00"
-fm = "75.30"
 
 [airport.frequencies]
 hf = "3.775"
@@ -256,7 +244,7 @@ secondary = { name = "23", heading = "227" }
 type = "airport"
 name = "FARAH"
 icao = "OAFR"
-display = true
+display = false
 elevation_feet = "2240"
 
 [airport.coordinates.dms]
@@ -269,10 +257,6 @@ zone_band = "S"
 grid = "MR"
 easting = "21698"
 northing = "81012"
-
-[airport.navaids]
-adf = "620.00"
-fm = "63.20"
 
 [airport.frequencies]
 hf = "3.975"
@@ -445,7 +429,7 @@ secondary = { name = "35", heading = "350" }
 type = "airport"
 name = "HERAT"
 icao = "OAHR"
-display = true
+display = false
 elevation_feet = "3182"
 
 [airport.coordinates.dms]
@@ -463,8 +447,6 @@ northing = "85477"
 tacan = "54X"
 vor = "116.20"
 ndb = "412.00"
-adf = "550.00"
-fm = "41.90"
 
 [airport.frequencies]
 hf = "3.750"
@@ -651,7 +633,7 @@ secondary = { name = "23", heading = "235" }
 type = "airport"
 name = "MAYMANA ZAHIRADDIN FARYABI"
 icao = "OAMN"
-display = true
+display = false
 elevation_feet = "2758"
 
 [airport.coordinates.dms]
@@ -683,7 +665,7 @@ secondary = { name = "32", heading = "318" }
 type = "airport"
 name = "NIMROZ"
 icao = "OANZ"
-display = true
+display = false
 elevation_feet = "1585"
 
 [airport.coordinates.dms]
@@ -696,10 +678,6 @@ zone_band = "R"
 grid = "MQ"
 easting = "10296"
 northing = "25934"
-
-[airport.navaids]
-adf = "260.00"
-fm = "34.20"
 
 [airport.frequencies]
 hf = "3.850"
@@ -719,7 +697,7 @@ secondary = { name = "32", heading = "317" }
 type = "airport"
 name = "QALA I NAW"
 icao = "OAQN"
-display = true
+display = false
 elevation_feet = "2921"
 
 [airport.coordinates.dms]
@@ -732,10 +710,6 @@ zone_band = "S"
 grid = "NU"
 easting = "10746"
 northing = "71475"
-
-[airport.navaids]
-adf = "230.00"
-fm = "63.90"
 
 [airport.frequencies]
 hf = "4.000"
@@ -787,7 +761,7 @@ secondary = { name = "32", heading = "319" }
 type = "airport"
 name = "SHINDAND"
 icao = "OASD"
-display = true
+display = false
 elevation_feet = "3716"
 
 [airport.coordinates.dms]
@@ -821,7 +795,7 @@ secondary = { name = "36", heading = "359" }
 [[airport]]
 type = "airport"
 name = "SHINDAND HELIPORT"
-display = true
+display = false
 elevation_feet = "3799"
 
 [airport.coordinates.dms]
@@ -834,10 +808,6 @@ zone_band = "S"
 grid = "MS"
 easting = "31966"
 northing = "96739"
-
-[airport.navaids]
-adf = "570.00"
-fm = "54.90"
 
 [airport.frequencies]
 hf = "3.925"
@@ -920,7 +890,7 @@ secondary = { name = "27", heading = "269" }
 type = "airport"
 name = "ZARANJ"
 icao = "OAZJ"
-display = true
+display = false
 elevation_feet = "1608"
 
 [airport.coordinates.dms]
